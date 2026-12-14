@@ -1,0 +1,7 @@
+﻿Equipo,Modo_escenario,Accion_evaluable,Reduccion_frecuencia_fraccion,Reduccion_detencion_media_fraccion,Fraccion_detencion_con_perdida_productiva,Margen_perdido_CLP_por_h,Costo_anual_tratamiento_CLP
+U-600-P-009,Cavitación,Revisión del régimen de succión y corrección de restricciones,0.3,0.15,0.6,280000,2400000
+U-100-P-029,Fuga sello mecánico,Mejora del montaje e inspección de condición del sello,0.25,0.2,0.8,360000,1800000
+U-300-P-036,Fuga sello mecánico,Inspección de condición y preparación del kit de sello,0.2,0.25,0.65,250000,1200000
+U-500-P-028,Temperatura rodamiento alta,Ruta de condición y revisión de lubricación,0.35,0.1,0.4,210000,900000
+U-300-K-010,Alta temperatura descarga,Inspección y limpieza programada del enfriador,0.25,0.25,0.7,500000,3500000
+U-100-K-008,Falla sello,Validación del control de fugas y estrategia de sellado,0.4,0.1,0.85,470000,5100000
