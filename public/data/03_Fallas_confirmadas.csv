@@ -1,0 +1,51 @@
+﻿Aviso,OT,Equipo,Fecha_hora_ocurrencia,Modo_falla,Estado_al_corte
+8700437,4501160,U-100-K-008,2025-06-22 07:30,Alta temperatura descarga,Cerrado
+8700438,4501161,U-100-K-008,2025-08-01 23:00,Falla sello,Sin cierre al corte
+8700439,4501162,U-100-K-008,2025-10-14 03:20,Falla sello,Cerrado
+8700436,4501159,U-100-K-008,2025-10-26 21:30,Alta temperatura descarga,Cerrado
+8700138,4500861,U-100-P-029,2025-01-12 07:10,Temperatura rodamiento alta,Cerrado
+8700140,4500863,U-100-P-029,2025-03-07 07:30,Fuga sello mecánico,Cerrado
+8700136,4500859,U-100-P-029,2025-03-09 08:20,Vibración alta,Cerrado
+8700139,4500862,U-100-P-029,2025-05-15 17:10,Fuga sello mecánico,Cerrado
+8700143,4500866,U-100-P-029,2025-06-01 20:10,Bajo caudal,Cerrado
+8700141,4500864,U-100-P-029,2025-07-12 07:40,Bajo caudal,Sin cierre al corte
+8700144,4500867,U-100-P-029,2025-08-19 17:10,Bajo caudal,Cerrado
+8700137,4500860,U-100-P-029,2025-09-20 22:40,Vibración alta,Cerrado
+8700142,4500865,U-100-P-029,2025-10-13 12:10,Vibración alta,Cerrado
+8700134,4500857,U-100-P-029,2025-11-09 16:40,Temperatura rodamiento alta,Sin cierre al corte
+8700450,4501173,U-300-K-010,2025-05-13 18:50,Falla sello,Sin cierre al corte
+8700444,4501167,U-300-K-010,2025-06-26 17:50,Alta temperatura descarga,Cerrado
+8700447,4501170,U-300-K-010,2025-06-29 12:20,Baja presión,Sin cierre al corte
+8700446,4501169,U-300-K-010,2025-07-14 22:20,Alta temperatura descarga,Cerrado
+8700448,4501171,U-300-K-010,2025-11-10 20:50,Vibración alta,Cerrado
+8700178,4500901,U-300-P-036,2025-02-01 08:00,Cavitación,Cerrado
+8700187,4500910,U-300-P-036,2025-03-24 00:40,Bajo caudal,Sin cierre al corte
+8700176,4500899,U-300-P-036,2025-05-02 14:50,Fuga sello mecánico,Cerrado
+8700184,4500907,U-300-P-036,2025-05-04 11:20,Fuga sello mecánico,Cerrado
+8700177,4500900,U-300-P-036,2025-05-08 09:30,Fuga sello mecánico,Cerrado
+8700185,4500908,U-300-P-036,2025-05-17 03:30,Temperatura rodamiento alta,Cerrado
+8700181,4500904,U-300-P-036,2025-07-08 09:20,Bajo caudal,Cerrado
+8700182,4500905,U-300-P-036,2025-11-01 07:00,Vibración alta,Cerrado
+8700183,4500906,U-300-P-036,2025-12-31 03:30,Temperatura rodamiento alta,Sin cierre al corte
+8700125,4500848,U-500-P-028,2025-01-28 15:30,Temperatura rodamiento alta,Cerrado
+8700133,4500856,U-500-P-028,2025-02-01 23:30,Cavitación,Sin cierre al corte
+8700132,4500855,U-500-P-028,2025-03-06 01:30,Vibración alta,Sin cierre al corte
+8700128,4500851,U-500-P-028,2025-03-06 03:10,Fuga sello mecánico,Cerrado
+8700123,4500846,U-500-P-028,2025-04-15 14:50,Temperatura rodamiento alta,Cerrado
+8700127,4500850,U-500-P-028,2025-07-14 02:50,Temperatura rodamiento alta,Cerrado
+8700126,4500849,U-500-P-028,2025-09-03 07:30,Fuga sello mecánico,Cerrado
+8700129,4500852,U-500-P-028,2025-09-03 14:10,Temperatura rodamiento alta,Cerrado
+8700131,4500854,U-500-P-028,2025-11-17 01:00,Temperatura rodamiento alta,Cerrado
+8700041,4500764,U-600-P-009,2025-01-04 10:10,Cavitación,Cerrado
+8700044,4500767,U-600-P-009,2025-01-26 17:00,Temperatura rodamiento alta,Cerrado
+8700034,4500757,U-600-P-009,2025-02-09 22:00,Fuga sello mecánico,Cerrado
+8700045,4500768,U-600-P-009,2025-03-02 15:30,Temperatura rodamiento alta,Cerrado
+8700035,4500758,U-600-P-009,2025-03-15 11:10,Cavitación,Sin cierre al corte
+8700046,4500769,U-600-P-009,2025-04-10 15:20,Bajo caudal,Cerrado
+8700043,4500766,U-600-P-009,2025-04-12 12:10,Vibración alta,Cerrado
+8700040,4500763,U-600-P-009,2025-05-05 19:50,Cavitación,Cerrado
+8700042,4500765,U-600-P-009,2025-05-17 09:40,Cavitación,Cerrado
+8700038,4500761,U-600-P-009,2025-06-07 05:10,Cavitación,Cerrado
+8700037,4500760,U-600-P-009,2025-08-10 17:00,Vibración alta,Cerrado
+8700039,4500762,U-600-P-009,2025-08-17 07:40,Cavitación,Cerrado
+8700047,4500770,U-600-P-009,2025-09-13 05:10,Temperatura rodamiento alta,Cerrado

@@ -1,0 +1,7 @@
+﻿Equipo,Unidad,Área,Tipo_equipo,Criticidad,Función,Estándar,Redundancia,Modo_escenario,Seguridad_1_a_5,Ambiente_1_a_5,Producción_1_a_5,Consecuencia_simulada
+U-600-P-009,U-600,Recuperación de Azufre,Bomba centrífuga,B,Impulsar solución de lavado al circuito de recirculación,"85 m³/h a 4,0–4,5 bar",Parcial,Cavitación,2,2,4,Pérdida de capacidad de lavado en punta
+U-100-P-029,U-100,Destilación Atmosférica,Bomba centrífuga,A,Transferir producto al circuito de alimentación,"120 m³/h a 5,0–5,6 bar",Sin respaldo total,Fuga sello mecánico,4,4,4,Pérdida de contención y reducción de alimentación
+U-300-P-036,U-300,FCC,Bomba centrífuga,B,Recircular fluido de enfriamiento al proceso,"95 m³/h a 3,8–4,2 bar",Parcial,Fuga sello mecánico,3,4,3,Derrame local y enfriamiento reducido
+U-500-P-028,U-500,Parque de Tanques,Bomba centrífuga,B,Transferir producto entre tanques,"75 m³/h a 3,2–3,8 bar",Operativa con cambio manual,Temperatura rodamiento alta,2,2,3,Interrupción del despacho mientras se habilita el respaldo
+U-300-K-010,U-300,FCC,Compresor,B,Suministrar gas de proceso al colector,800 Nm³/h a 6 bar,Parcial,Alta temperatura descarga,4,3,4,Disparo del compresor y reducción de producción
+U-100-K-008,U-100,Destilación Atmosférica,Compresor,A,Comprimir gas de proceso y mantener su contención,950 Nm³/h a 7 bar y sin fuga detectable en operación,Sin respaldo total,Falla sello,5,4,4,Liberación de gas con potencial de lesión fatal

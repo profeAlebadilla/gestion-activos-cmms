@@ -1,0 +1,11 @@
+﻿OT_simulada,Equipo,Alcance_preliminar,Especialidad,Tecnicos_simultaneos,Duracion_h,HH_pendientes,Fecha_ventana,Desde,Hasta,Fecha_limite,Prioridad_registrada,Materiales_listos,Permisos_listos,Alcance_listo
+TF-01,U-600-P-009,Inspección de succión y verificación de cavitación,Mecánica,2,4,8,2026-01-05,08:00,12:00,2026-01-07,Alta,Sí,Sí,Sí
+TF-02,U-100-P-029,Inspección del sello y prueba de estanqueidad,Mecánica,2,4,8,2026-01-05,08:00,12:00,2026-01-09,Alta,Sí,Sí,Sí
+TF-03,U-300-P-036,Inspección de sello con kit reservado,Mecánica,2,4,8,2026-01-06,10:00,16:00,2026-01-09,Media,No,Sí,Sí
+TF-04,U-500-P-028,Medición de temperatura y vibración en rodamiento,Instrumentación,1,3,3,2026-01-06,08:00,12:00,2026-01-08,Alta,Sí,Sí,Sí
+TF-05,U-300-K-010,Comprobar señal de temperatura y alarmas,Instrumentación,1,4,4,2026-01-06,08:00,12:00,2026-01-06,Alta,Sí,Sí,Sí
+TF-06,U-100-K-008,Prueba de la función de alarma y aislamiento,Instrumentación,1,4,4,2026-01-07,08:00,12:00,2026-01-07,Alta,Sí,No,Sí
+TF-07,U-600-P-009,Revisión de conexiones del motor,Eléctrica,1,3,3,2026-01-07,08:00,12:00,2026-01-08,Media,Sí,Sí,Sí
+TF-08,U-100-P-029,Ensayo eléctrico previo a retorno a servicio,Eléctrica,1,4,4,2026-01-07,10:00,16:00,2026-01-09,Media,Sí,Sí,Sí
+TF-09,U-100-K-008,Inspección del conjunto de sello,Mecánica,2,5,10,2026-01-08,08:00,14:00,2026-01-08,Alta,Sí,Sí,No
+TF-10,U-300-K-010,Limpieza e inspección del enfriador,Mecánica,2,5,10,2026-01-09,08:00,14:00,2026-01-09,Alta,Sí,Sí,Sí
